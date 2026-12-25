@@ -1,5 +1,7 @@
 # The maximal Kemeny constant of an n-vertex graph
 
+Zenodo: [doi:10.5281/zenodo.23329545](https://doi.org/10.5281/zenodo.23329545) (all versions).
+
 Yitzchak Shmalo, Einstein Institute of Mathematics, The Hebrew University of Jerusalem
 
 For simple random walk on a connected simple graph with n vertices, Kemeny's constant is at most n³/54 + (37/8) n^(5/2), and two complete graphs of order ⌊n/3⌋ joined by a path attain the leading term. The maximum of Kemeny's constant over connected n-vertex graphs is therefore asymptotic to n³/54. This proves the Kemeny-constant assertion of Open Problem 6.13 in D. Aldous and J. A. Fill, *Reversible Markov Chains and Random Walks on Graphs*. The relaxation-time assertion of the same problem, proved by Aksoy, Chung, Tait and Tobin (Adv. in Appl. Math. 101 (2018), 1–14), also follows from the bound, because the relaxation time never exceeds Kemeny's constant.
