@@ -10,7 +10,7 @@ The proof is elementary. It uses the effective-resistance formula for Kemeny's c
 
 ## Files
 
-- `paper/main.pdf`: the paper
+- [`paper/main.pdf`](paper/main.pdf) ([Zenodo version](https://doi.org/10.5281/zenodo.24181327)): the paper
 - `paper/main.tex`: LaTeX source
 
 ## Citation
